@@ -1,0 +1,1 @@
+# AI-Driven-crop-disease-prediction-and-management-system
